@@ -1,0 +1,32 @@
+# Bytecode / cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Environments / IDE
+.env
+.venv/
+.idea/
+.vscode/
+
+# Local data and logs
+data/
+logs/
+
+# Models and weights (large files)
+models/
+*.gguf
+*.onnx
+*.bin
+
+# Generated indexes / embeddings
+*.faiss
+*.npz
+*.npy
+*.jsonl
+
+# Streamlit / temp
+.streamlit/
+.pytest_cache/
+
+FIXES_SUMMARY.md
